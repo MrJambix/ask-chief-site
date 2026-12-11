@@ -1,0 +1,2 @@
+# Web app build output: keep files byte for byte
+app/** -text
